@@ -6,9 +6,9 @@ For the last 18 months I worked on Lenovo's FP&A team supporting management repo
 
 #### What I'm building
 
-**[Finsight](https://github.com/Loki1928/Finsight)** — a personal-finance reconciliation platform that ingests bank statements and reconciles transactions across sources (banks, wallets, credit cards, cash) into a single canonical ledger. FastAPI + SQLite + Google OAuth, deployed on Railway.
+**[Finsight](https://github.com/Loki1928/Finsight)** — a personal-finance intelligence platform that ingests bank statements and reconciles transactions across sources (banks, wallets, credit cards) into a single canonical ledger. FastAPI + Postgres + Google OAuth, deployed on Render.
 
-🔗 Live demo → [finsight-production-db99.up.railway.app](https://finsight-production-db99.up.railway.app/)
+🔗 Live demo → [finsight-al2x.onrender.com](https://finsight-al2x.onrender.com) *(private beta)*
 
 More projects shipping soon — quantitative FP&A work on real public companies, SaaS metrics engines, and AI-assisted variance commentary.
 
